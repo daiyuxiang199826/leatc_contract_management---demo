@@ -1,0 +1,68 @@
+/* 签字意见容器 - 左侧色块 */
+.signatureWrapper {
+  position: relative;
+  margin-bottom: 12px;
+  padding-left: 4px;
+}
+
+/* 左侧橙色强调色块 */
+.signatureWrapper::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: linear-gradient(180deg, #FA8C16 0%, #D48806 100%);
+  border-radius: 2px 0 0 2px;
+  z-index: 1;
+}
+
+/* Card 容器样式 */
+.signatureCard {
+  border: 1px solid #FFD591;
+  border-left: none;
+  border-radius: 0 6px 6px 0;
+  box-shadow: 0 2px 8px rgba(250, 140, 22, 0.08);
+  transition: box-shadow 0.3s ease;
+}
+
+.signatureCard:hover {
+  box-shadow: 0 4px 12px rgba(250, 140, 22, 0.15);
+}
+
+/* 标题样式 */
+.signatureTitle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #D48806;
+}
+
+.signatureTitleIcon {
+  font-size: 16px;
+  color: #FA8C16;
+}
+
+/* 编辑器包装 */
+.editorWrapper {
+  border: 1px solid #FFD591;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #FFFBF0;
+}
+
+.toolbar {
+  border-bottom: 1px solid #FFE7BA;
+  background: #FFF7E6;
+}
+
+.editor {
+  min-height: 120px;
+  max-height: 400px;
+  height: auto;
+  overflow-y: auto;
+  background: #FFFFFF;
+}

@@ -1,0 +1,148 @@
+/* ==================== 列表页功能模块共用样式 ==================== */
+/* 此文件包含所有列表页共用的样式 */
+
+/* Tabs 导航栏 margin 清零 */
+.ant-tabs-nav {
+  margin-bottom: 0 !important;
+}
+
+/* 隐藏 Ant Design 表格测量行 */
+.ant-table-measure-row {
+  display: none !important;
+}
+
+/* 禁用 Ant Design 表格内部滚动，让 wrapper 统一管理 */
+.ant-table-content {
+  overflow: visible !important;
+}
+
+/* 表格 sticky 表头固定 */
+.ant-table-thead > tr > th {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 2 !important;
+}
+
+/* 表格操作列按钮紧凑样式 */
+.ant-table-tbody > tr > td .ant-btn-link {
+  padding: 0 4px !important;
+  margin-right: 8px !important;
+  height: 16px !important;
+  line-height: 16px !important;
+  font-size: 13px !important;
+}
+.ant-table-tbody > tr > td .ant-btn-link:last-child {
+  margin-right: 0 !important;
+}
+.ant-table-tbody > tr > td .ant-btn-link .anticon {
+  font-size: 13px !important;
+}
+.ant-table-tbody > tr > td .ant-space {
+  line-height: 16px !important;
+}
+
+/* 表格复选框列垂直居中 */
+.ant-table-thead > tr > th .ant-checkbox-wrapper,
+.ant-table-tbody > tr > td .ant-checkbox-wrapper {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+.ant-table-thead > tr > th .ant-checkbox,
+.ant-table-tbody > tr > td .ant-checkbox {
+  display: flex !important;
+  align-items: center !important;
+}
+
+/* 表格 wrapper 纵向滚动条样式 */
+.tableWrapper::-webkit-scrollbar {
+  width: 10px;
+  height: 0;
+}
+.tableWrapper::-webkit-scrollbar-track {
+  background: #f0f0f0;
+  border-radius: 5px;
+}
+.tableWrapper::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 5px;
+}
+.tableWrapper::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* 外部横向滚动条轨道样式 */
+.scrollbarTrack::-webkit-scrollbar {
+  height: 10px;
+}
+.scrollbarTrack::-webkit-scrollbar-track {
+  background: #f0f0f0;
+  border-radius: 5px;
+}
+.scrollbarTrack::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 5px;
+}
+.scrollbarTrack::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* ==================== 页面模式样式 ==================== */
+
+/* 详情页 CSS Grid 布局样式 */
+/* Card body padding=0，Grid 只显示内部分隔线，外边框由 Card 提供 */
+.detail-grid .label {
+  padding: 4px 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(0, 0, 0, 0.45);
+  white-space: nowrap;
+  background: #fafafa;
+  border-bottom: 1px solid #e8e8e8;
+  border-right: 1px solid #e8e8e8;
+}
+.detail-grid .value {
+  padding: 4px 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(0, 0, 0, 0.88);
+  border-bottom: 1px solid #e8e8e8;
+  word-break: break-word;
+}
+.detail-grid .label.full {
+  grid-column: 1 / 2;
+}
+.detail-grid .value.full {
+  grid-column: 2 / -1;
+}
+
+/* 分组标题色条 */
+.section-title {
+  display: inline-flex;
+  align-items: center;
+  font-weight: 600;
+  font-size: 14px;
+}
+.section-title::before {
+  content: '';
+  display: inline-block;
+  width: 3px;
+  height: 14px;
+  border-radius: 2px;
+  margin-right: 8px;
+  background: #1677ff;
+}
+
+/* 明细表表头统一样式 */
+.detail-table .ant-table-thead > tr > th {
+  background: #fafafa !important;
+  font-weight: 600;
+}
+
+/* 新建/编辑页 Form.Item 间距缩小 */
+.form-compact .ant-form-item {
+  margin-bottom: 12px;
+}
+.form-compact .ant-card-body {
+  padding-bottom: 0;
+}

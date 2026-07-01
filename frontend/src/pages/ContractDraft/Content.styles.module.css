@@ -1,0 +1,12 @@
+.editorContainer { height: 100vh; display: flex; flex-direction: column; background: #f5f5f5; }
+.topBar { padding: 8px 16px; background: #fff; border-bottom: 1px solid #e8e8e8; display: flex; justify-content: space-between; align-items: center; }
+.toolbar { padding: 8px 16px; background: #fafafa; border-bottom: 1px solid #e8e8e8; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.toolbarBtn { width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; border: 1px solid #d9d9d9; border-radius: 4px; cursor: pointer; background: #fff; transition: all 0.2s; }
+.editorBody { flex: 1; display: flex; overflow: hidden; }
+.sidePanel { padding: 16px; overflow-y: auto; }
+.leftPanel { width: 200px; background: #fafafa; border-right: 1px solid #e8e8e8; }
+.rightPanel { width: 240px; background: #fafafa; border-left: 1px solid #e8e8e8; }
+.editorArea { flex: 1; padding: 16px; overflow: auto; background: #fff; }
+.editorContent { width: 100%; min-height: 100%; padding: 24px; background: #fff; border: 1px solid #e8e8e8; border-radius: 8px; font-size: 14px; line-height: 1.8; outline: none; font-family: "Microsoft YaHei", "PingFang SC", sans-serif; }
+.colorSwatch { width: 20px; height: 20px; cursor: pointer; }
+.dividerVertical { height: 24px; }

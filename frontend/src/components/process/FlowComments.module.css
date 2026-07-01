@@ -1,0 +1,80 @@
+.flowCommentList {
+  padding: 4px 0;
+}
+
+.flowCommentItem {
+  padding: 12px;
+  border-bottom: 1px solid #f5f5f5;
+
+  &:hover {
+    background-color: #fafafa;
+  }
+}
+
+/* 本人评论样式区分 */
+.flowCommentMine {
+  background-color: #f0f5ff;
+}
+
+.flowCommentHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.flowCommentAuthorInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.flowCommentAuthor {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.flowCommentDept {
+  font-size: 12px;
+  color: #8c8c8c;
+}
+
+.flowCommentNode {
+  font-size: 12px;
+  color: #8c8c8c;
+  margin-left: auto;
+}
+
+.flowCommentTime {
+  font-size: 12px;
+  color: #8c8c8c;
+  margin-bottom: 8px;
+}
+
+.flowCommentContent {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #262626;
+  margin-bottom: 8px;
+}
+
+.flowCommentFooter {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.flowCommentAction {
+  font-size: 12px;
+  color: #1890ff;
+  cursor: pointer;
+
+  &:hover {
+    color: #40a9ff;
+    text-decoration: underline;
+  }
+}
+
+.flowCommentReceivers {
+  font-size: 12px;
+  color: #8c8c8c;
+}

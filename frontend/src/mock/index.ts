@@ -1,0 +1,1 @@
+export { fetchProcessData, submitProcess, approveProcess, rejectProcess, withdrawProcess } from './processMock';

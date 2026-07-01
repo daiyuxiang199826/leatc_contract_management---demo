@@ -1,0 +1,26 @@
+/* 侧边栏滚动条美化 */
+.sidebarMenuScroll::-webkit-scrollbar {
+  width: 6px;
+}
+.sidebarMenuScroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.sidebarMenuScroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 3px;
+}
+.sidebarMenuScroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+/* 主内容区域 */
+.mainContent {
+  margin: 4px;
+  padding: 4px;
+  background: #fff;
+  border-radius: 6px;
+  overflow-x: hidden;
+  overflow-y: auto;
+  flex: 1;
+  min-height: 0;
+}

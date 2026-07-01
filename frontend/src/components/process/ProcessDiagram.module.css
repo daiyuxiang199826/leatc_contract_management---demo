@@ -1,0 +1,159 @@
+.diagram {
+  padding: 24px;
+  overflow-x: auto;
+  background: #f5f7fa;
+}
+
+.nodeList {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: max-content;
+}
+
+.nodeItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* 节点卡片 - 精致商务风 */
+.nodeCard {
+  width: 180px;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+/* 开始节点 - 左侧圆角 */
+.nodeCard[data-node-type="start"] {
+  border-radius: 6px 0 0 6px;
+}
+
+/* 结束节点 - 右侧圆角 */
+.nodeCard[data-node-type="end"] {
+  border-radius: 0 6px 6px 0;
+}
+
+/* 当前节点 - 多层阴影高亮 */
+.nodeCardCurrent {
+  border-color: #fa8c16;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08), 0 8px 16px rgba(250, 140, 22, 0.12);
+}
+
+/* 标题栏 - 优雅字体 */
+.nodeHeader {
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  position: relative;
+}
+
+/* 已完成节点 - 金色顶部边框点缀 */
+.nodeCard[data-status="completed"] .nodeHeader::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: #faad14;
+}
+
+/* 内容区 - 固定高度确保节点对齐 */
+.nodeBody {
+  height: 56px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 400;
+  color: #262626;
+  background: #fafbfc;
+}
+
+.nodeRoleName {
+  color: #595959;
+  font-size: 12px;
+}
+
+.nodeAssignees {
+  color: #262626;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+.nodeTime {
+  color: #8c8c8c;
+  font-size: 11px;
+  margin-top: 4px;
+}
+
+/* 底部状态栏 - 固定高度，强制单行 */
+.nodeStatusBar {
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-top: 1px solid #f0f0f0;
+  font-size: 11px;
+  color: #8c8c8c;
+  background: #fff;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.nodeStatusBar .statusViewed {
+  color: #1890ff;
+  font-weight: 500;
+}
+
+.nodeStatusBar .statusOperated {
+  color: #52c41a;
+  font-weight: 500;
+}
+
+.nodeStatusBar .statusDivider {
+  color: #d9d9d9;
+}
+
+/* 箭头 - 水平连接 */
+.arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #d9d9d9;
+  transition: color 0.3s ease;
+}
+
+.arrowActive {
+  color: #52c41a;
+}
+
+.arrow svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* hover 效果 */
+.nodeCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.12);
+}
+
+.nodeCardCurrent:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.12), 0 12px 20px rgba(250, 140, 22, 0.16);
+}
