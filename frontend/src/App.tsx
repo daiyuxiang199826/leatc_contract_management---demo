@@ -95,20 +95,7 @@ const PerformanceEvaluation = lazy(() => import('./pages/PerformanceEvaluation')
 const PerformanceEvaluationFormPage = lazy(() => import('./pages/PerformanceEvaluation/FormPage'));
 const PerformanceEvaluationDetailPage = lazy(() => import('./pages/PerformanceEvaluation/DetailPage'));
 
-let isReloadRedirect = false;
-const navEntries = performance.getEntriesByType('navigation') as PerformanceNavigationTiming[];
-if (navEntries.length > 0 && navEntries[0].type === 'reload') {
-  if (window.location.pathname !== '/') {
-    isReloadRedirect = true;
-    window.location.replace('/');
-  }
-}
-
 export default function App() {
-  if (isReloadRedirect) {
-    return null;
-  }
-
   return (
     <Routes>
       <Route path="/login" element={<PublicRoute><Login /></PublicRoute>} />

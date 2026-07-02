@@ -4,7 +4,7 @@ import { Card, Descriptions, Tag, Tabs, Table, Button, Space, Timeline, Typograp
 import { EditOutlined, FileTextOutlined, ArrowLeftOutlined } from '@ant-design/icons';
 import { useContractStore } from '../../stores/contractStore';
 import { descriptionsStyle } from '../../styles/listPage';
-import { STATUS_MAP, PAYMENT_TYPE_MAP, PRICE_TYPE_MAP, PARTY_ROLE_MAP } from './shared/constants';
+import { CONTRACT_STATUS_MAP, PAYMENT_TYPE_MAP, PRICE_TYPE_MAP, PARTY_ROLE_MAP } from './shared/constants';
 import styles from './Detail.styles.module.css';
 
 const { Title, Text, Paragraph } = Typography;
@@ -73,7 +73,7 @@ export default function ContractDraftDetail() {
               <Descriptions.Item label="合同类型">{contract.contractType}</Descriptions.Item>
               <Descriptions.Item label="收付款类型"><Tag color={PAYMENT_TYPE_MAP[contract.paymentType].color}>{PAYMENT_TYPE_MAP[contract.paymentType].label}</Tag></Descriptions.Item>
               <Descriptions.Item label="价格类型"><Tag color={PRICE_TYPE_MAP[contract.priceType].color}>{PRICE_TYPE_MAP[contract.priceType].label}</Tag></Descriptions.Item>
-              <Descriptions.Item label="单据状态"><Tag color={STATUS_MAP[contract.status].color}>{STATUS_MAP[contract.status].label}</Tag></Descriptions.Item>
+              <Descriptions.Item label="单据状态"><Tag color={CONTRACT_STATUS_MAP[contract.status].color}>{CONTRACT_STATUS_MAP[contract.status].label}</Tag></Descriptions.Item>
               <Descriptions.Item label="是否框架合同">{contract.isFramework ? '是' : '否'}</Descriptions.Item>
               <Descriptions.Item label="是否补充合同">{contract.isSupplementary ? '是' : '否'}</Descriptions.Item>
               <Descriptions.Item label="所属项目">{contract.projectName || '-'}</Descriptions.Item>
@@ -176,7 +176,7 @@ export default function ContractDraftDetail() {
         <Space>
           <Button icon={<ArrowLeftOutlined />} onClick={() => navigate('/contract/draft')}>返回列表</Button>
           <Title level={4} style={{ margin: 0 }}>{contract.contractName}</Title>
-          <Tag color={STATUS_MAP[contract.status].color}>{STATUS_MAP[contract.status].label}</Tag>
+          <Tag color={CONTRACT_STATUS_MAP[contract.status].color}>{CONTRACT_STATUS_MAP[contract.status].label}</Tag>
         </Space>
         <Space>
           {(contract.status === 'draft' || contract.status === 'rejected') && (
